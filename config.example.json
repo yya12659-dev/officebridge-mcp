@@ -1,0 +1,42 @@
+{
+  "providers": {
+    "tencent-docs": {
+      "enabled": true,
+      "transport": "streamable-http",
+      "url": "https://docs.qq.com/openapi/mcp",
+      "headers": { "Authorization": "${TENCENT_DOCS_TOKEN}" }
+    },
+    "feishu": {
+      "enabled": false,
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y", "@larksuiteoapi/lark-mcp", "mcp",
+        "-a", "${FEISHU_APP_ID}",
+        "-s", "${FEISHU_APP_SECRET}"
+      ]
+    },
+    "dingtalk": {
+      "enabled": false,
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "dingtalk-mcp@latest"],
+      "env": {
+        "DINGTALK_Client_ID": "${DINGTALK_CLIENT_ID}",
+        "DINGTALK_Client_Secret": "${DINGTALK_CLIENT_SECRET}",
+        "ACTIVE_PROFILES": "contact,calendar,todo,bot"
+      }
+    },
+    "wecom": {
+      "enabled": false,
+      "transport": "streamable-http",
+      "url": "${WECOM_MCP_URL}",
+      "tool_overrides": {
+        "search": "",
+        "read": "",
+        "create": "",
+        "list": ""
+      }
+    }
+  }
+}
