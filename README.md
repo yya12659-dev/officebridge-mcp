@@ -154,3 +154,5 @@ Tests mock the downstream MCP servers; no real credentials needed.
 MIT. OfficeBridge is an independent open-source project, not affiliated
 with Tencent, ByteDance, Alibaba or their office products. Platform
 names are used only to describe interoperability.
+
+<!-- mcp-name: io.github.yya12659-dev/officebridge-mcp -->

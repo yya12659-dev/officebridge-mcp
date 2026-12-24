@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yya12659-dev/officebridge-mcp",
+  "description": "Aggregate official Feishu, DingTalk, WeCom and Tencent Docs MCP servers behind unified tools.",
+  "repository": {
+    "url": "https://github.com/yya12659-dev/officebridge-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "officebridge-mcp",
+      "version": "0.2.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
